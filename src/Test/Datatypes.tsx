@@ -1,11 +1,13 @@
 function Datatype(){
-    let a:number =10;
-    let b:boolean=true;
-    let c:string ='this is string';
-    let d:any = 10;
-    let e:undefined=undefined;
+    //let a:number =10;
+    //let b:boolean=true;
+    //let c:string ='this is string';
+    //let d:any = 10;
+    //let e:undefined=undefined;
+    let isloggedin:boolean = false
     return(
         <>
+        {/*
         <h1>this is the number::
             `${a}`
         </h1>
@@ -21,7 +23,9 @@ function Datatype(){
         </h1>
          <h1>this is the undefined::
             `${e}`
-        </h1>      
+        </h1>  */}
+        {isloggedin? (<h1>Logout</h1>):(<h2>Login</h2>)}
+
         
         </>
     );
